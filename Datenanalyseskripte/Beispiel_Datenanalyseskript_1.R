@@ -8,7 +8,7 @@
 # Datum:   28.08.2024
 
 # Daten von Festplatte einlesen
-daten <- read.csv("progr-und-deskr-stat-25/1_Einfuehrung/Beispieldaten.csv")
+daten <- read.csv("progr-und-deskr-stat-25/Daten/Beispieldaten.csv")
 
 # Mittelwerte der Variablen berechnen
 mittelwert_1 <- mean(daten$Variable1)
